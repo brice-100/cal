@@ -1,0 +1,44 @@
+  body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color:#f0f0f0;
+    }
+    .calculatrice {
+      background: plum;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 260px;
+      text-align: center;
+      box-shadow: 3px 3px 3px;
+    }
+    input {
+      width: 90%;
+      height: 40px;
+      font-size: 20px;
+      text-align: right;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 5px;
+    }
+    button {
+      width: 55px;
+      height: 55px;
+      margin: 5px;
+      font-size: 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #f0f0f0;
+    }
+       button:hover {
+      background-color: #ddd;
+    }
+    .egale {
+      background-color: #4caf50;
+      color: white;
+    }
